@@ -1,0 +1,10 @@
+out/
+dist/
+fixtures/blocks/
+
+node_modules/
+__pycache__/
+*.pyc
+.env
+
+.DS_Store
